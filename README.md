@@ -347,7 +347,7 @@ Turning ideas into practical digital products.
 
 ## 🟣 ZEMORA TECHNOLOGIES
 
-<img src="https://img.shields.io/badge/STARTUP%20%2F%20TECHNOLOGY-7C3AED?style=flat-square"/>
+<img src="https://img.shields.io/static/v1?label=&message=STARTUP%20%2F%20TECHNOLOGY&color=7C3AED&style=flat-square"/>
 
 A technology initiative focused on building digital solutions for real-world problems.
 
@@ -446,7 +446,7 @@ Building the bridge between software engineering and artificial intelligence.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IbnuShemsudin&bg_color=0B1020&color=CBD5E1&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=IBNU%20SHEMSUDIN%20%2F%2F%20CONTRIBUTION%20MATRIX" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IbnuShemsudin&bg_color=0B1020&color=CBD5E1&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=IBNU%20SHEMSUDIN%20-%20CONTRIBUTION%20MATRIX" width="95%"/>
 
 </div>
 
