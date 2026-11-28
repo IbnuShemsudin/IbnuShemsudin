@@ -1,655 +1,240 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&text=IBNU%20SHEMSUDIN&fontSize=58&fontColor=ffffff&fontAlignY=36&desc=SOFTWARE%20ENGINEER%20%20%2F%20%20FULL-STACK%20DEVELOPER%20%20%2F%20%20AI%20ENGINEER&descSize=14&descAlignY=57&animation=fadeIn&color=0:020617,35:0F172A,65:312E81,100:7C3AED"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&text=Ibnu%20Shemsudin&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Full-Stack%20Developer%20%C2%B7%20Aspiring%20AI%20Engineer&descSize=18&descAlignY=60&animation=fadeIn&color=0:4F46E5,50:7C3AED,100:C026D3"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=C4B5FD&center=true&vCenter=true&width=900&lines=I+BUILD+SYSTEMS.;I+DESIGN+DIGITAL+PRODUCTS.;I+SOLVE+REAL-WORLD+PROBLEMS.;I'M+MOVING+FROM+SOFTWARE+ENGINEERING+TO+AI.;BUILDING+THE+FUTURE%2C+ONE+SYSTEM+AT+A+TIME." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=700&lines=I+build+systems.;I+design+digital+products.;I+solve+real-world+problems.;Moving+from+software+engineering+to+AI.;Building+the+future%2C+one+system+at+a+time." alt="Typing animation"/>
 
-<br><br>
+<br/>
 
-<a href="https://github.com/IbnuShemsudin">
-<img src="https://img.shields.io/badge/GITHUB-020617?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="mailto:musteshemsu@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://linkedin.com/in/abdurezakshemsu">
-<img src="https://img.shields.io/badge/LINKEDIN-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<a href="https://github.com/IbnuShemsudin"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://linkedin.com/in/abdurezakshemsu"><img src="https://img.shields.io/badge/LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:musteshemsu@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
-<br><br>
+<br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=IbnuShemsudin&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS"/>
+<a href="#about">About</a> &nbsp;·&nbsp;
+<a href="#now">Now</a> &nbsp;·&nbsp;
+<a href="#stack">Stack</a> &nbsp;·&nbsp;
+<a href="#projects">Projects</a> &nbsp;·&nbsp;
+<a href="#roadmap">Roadmap</a> &nbsp;·&nbsp;
+<a href="#stats">Stats</a> &nbsp;·&nbsp;
+<a href="#contact">Contact</a>
 
-</div>
+<br/>
 
-<br>
-
----
-
-<div align="center">
-
-# `01 / IDENTITY`
-
-### SOFTWARE ENGINEER FROM 🇪🇹 ETHIOPIA
-
-**MERN STACK DEVELOPER → AI ENGINEER**
+<img src="https://komarev.com/ghpvc/?username=IbnuShemsudin&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
 
 </div>
 
-<br>
+<br/>
+
+## About
 
 <table>
 <tr>
+<td width="55%" valign="top">
 
-<td width="58%" valign="top">
+Hi, I'm **Ibnu** 👋 a Software Engineering student and full-stack developer from Ethiopia 🇪🇹.
 
-## ⚡ I BUILD DIGITAL PRODUCTS
+I take ideas all the way to real products: design, frontend, backend, database, deployment, and the improvements that come after launch.
 
-I'm **Ibnu Shemsudin**, a Software Engineering student and full-stack developer focused on turning ideas into real, usable products.
+Right now I'm extending that foundation into **AI and Machine Learning**, because I don't only want to build software, I want to build technology that matters.
 
-I work across the complete development cycle:
+> *Technology is a tool. Impact is the destination.*
 
-```text
-IDEA
- ↓
-PRODUCT DESIGN
- ↓
-FRONTEND
- ↓
-BACKEND
- ↓
-DATABASE
- ↓
-DEPLOYMENT
- ↓
-IMPROVEMENT
+</td>
+<td width="45%" valign="top">
+
+```ts
+const ibnu = {
+  role: "Software Engineer",
+  stack: "MERN · React Native",
+  location: "Ethiopia 🇪🇹",
+  learning: ["Python", "ML", "AI"],
+  building: "Zemora Technologies",
+  goal: "Ship intelligent products",
+};
 ```
 
-My current evolution is taking me from traditional software engineering toward **Artificial Intelligence, Machine Learning and intelligent systems**.
-
-> **I don't want to only build software.**
->
-> **I want to build technology that matters.**
-
 </td>
-
-<td width="42%" valign="top">
-
-## 🧬 MY STACK OF THINKING
-
-```text
-┌──────────────────────┐
-│  SOFTWARE ENGINEER   │
-├──────────────────────┤
-│  FULL-STACK SYSTEMS  │
-├──────────────────────┤
-│  PRODUCT DEVELOPMENT │
-├──────────────────────┤
-│  ARTIFICIAL          │
-│  INTELLIGENCE        │
-├──────────────────────┤
-│  REAL-WORLD IMPACT   │
-└──────────────────────┘
-```
-
-### Current direction
-
-`Software`  
-`AI`  
-`Automation`  
-`SaaS`  
-`African Technology`
-
-</td>
-
 </tr>
 </table>
 
----
+<br/>
+
+## Now
 
 <div align="center">
 
-# `02 / NOW`
+| 🎓 Studying | 💻 Building | 🤖 Exploring | 🚀 Creating |
+|:---:|:---:|:---:|:---:|
+| Software Engineering | Full-stack products | AI + Machine Learning | Zemora Technologies |
 
-### WHAT I'M DOING RIGHT NOW
+`Learn` → `Build` → `Ship` → `Improve` → `Repeat`
 
 </div>
 
-<br>
+<br/>
+
+## Stack
+
+<div align="center">
+
+| | |
+|:---|:---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,python,html,css" align="center"/> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux" align="center"/> |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,firebase,supabase" align="center"/> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman" align="center"/> |
+| **Mobile** | `React Native` &nbsp; `Expo` &nbsp; `Reanimated` |
+| **AI / Data** | `Python` &nbsp; `NumPy` &nbsp; `Pandas` &nbsp; `Machine Learning` |
+
+</div>
+
+<br/>
+
+## Projects
 
 <table>
 <tr>
+<td width="50%" valign="top">
 
-<td align="center" width="25%">
+### 🟣 Zemora Technologies
+<sub>STARTUP · TECHNOLOGY</sub>
 
-## 🎓
+A technology initiative building digital solutions for real-world problems, with a mission to turn technology into practical impact.
 
-### STUDYING
-
-Software  
-Engineering
-
-</td>
-
-<td align="center" width="25%">
-
-## 💻
-
-### BUILDING
-
-Full-Stack  
-Products
+`Software` `AI` `Automation` `SaaS`
 
 </td>
+<td width="50%" valign="top">
 
-<td align="center" width="25%">
+### 🛒 E-Commerce Platform
+<sub>PRODUCT CONCEPT</sub>
 
-## 🤖
+A scalable marketplace designed around the needs of the Ethiopian digital economy.
 
-### EXPLORING
-
-AI +  
-Machine Learning
-
-</td>
-
-<td align="center" width="25%">
-
-## 🚀
-
-### CREATING
-
-Zemora  
-Technologies
+`React` `Node.js` `MongoDB` `React Native`
 
 </td>
-
 </tr>
-</table>
-
-<br>
-
-<div align="center">
-
-`LEARN` → `BUILD` → `SHIP` → `IMPROVE` → `REPEAT`
-
-</div>
-
----
-
-# `03 / CAPABILITIES`
-
-<table>
 <tr>
-
 <td width="50%" valign="top">
 
-### 🌐 FULL-STACK ENGINEERING
+### 🎓 Learning Management System
+<sub>FULL-STACK PRODUCT</sub>
 
-Building complete web systems from interface to infrastructure.
+One centralized platform connecting students, teachers and administrators in a single digital experience.
 
-**Frontend**
-
-`React` `Next.js` `Tailwind`
-
-**Backend**
-
-`Node.js` `Express`
-
-**Data**
-
-`MongoDB` `PostgreSQL`
+`React` `Node.js` `Database`
 
 </td>
-
 <td width="50%" valign="top">
 
-### 📱 MOBILE DEVELOPMENT
-
-Creating cross-platform mobile experiences focused on usability, performance and clean interfaces.
-
-`React Native`
-
-`Expo`
-
-`Reanimated`
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🤖 AI & INTELLIGENT SYSTEMS
-
-Expanding my engineering foundation into machine learning and AI-powered applications.
-
-`Python`
-
-`NumPy`
-
-`Pandas`
-
-`Machine Learning`
-
-`AI`
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🏗️ PRODUCT ENGINEERING
-
-Turning ideas into practical digital products.
-
-`E-Commerce`
-
-`LMS`
-
-`SaaS`
-
-`Automation`
-
-`Business Systems`
-
-</td>
-
-</tr>
-</table>
-
----
-
-<div align="center">
-
-# `04 / TECHNOLOGY`
-
-### MY ENGINEERING TOOLBOX
-
-</div>
-
-<br>
-
-<div align="center">
-
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=js,ts,python,html,css&theme=dark"/>
-
-<br><br>
-
-### FRONTEND
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux&theme=dark"/>
-
-<br><br>
-
-### BACKEND + DATABASE
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,firebase,supabase&theme=dark"/>
-
-<br><br>
-
-### TOOLS + INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman&theme=dark"/>
-
-<br><br>
-
-### MOBILE
-
-`React Native` · `Expo` · `Reanimated`
-
-<br><br>
-
-### AI / DATA
-
-`Python` · `NumPy` · `Pandas` · `Machine Learning`
-
-</div>
-
----
-
-<div align="center">
-
-# `05 / BUILT & BUILDING`
-
-### PRODUCTS • IDEAS • EXPERIMENTS
-
-</div>
-
-<br>
-
-<table>
-<tr>
-
-<td width="50%" valign="top">
-
-## 🟣 ZEMORA TECHNOLOGIES
-
-`STARTUP / TECHNOLOGY`
-
-A technology initiative focused on building digital solutions for real-world problems.
-
-### Focus
-
-`Software`
-
-`AI`
-
-`Automation`
-
-`SaaS`
-
-**Mission:** turn technology into practical impact.
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🟦 E-COMMERCE PLATFORM
-
-`PRODUCT CONCEPT`
-
-A scalable marketplace concept designed around the needs of the Ethiopian digital economy.
-
-### Stack
-
-`React`
-
-`Node.js`
-
-`MongoDB`
-
-`React Native`
-
-</td>
-
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-## 🟪 LEARNING MANAGEMENT SYSTEM
-
-`FULL-STACK PRODUCT`
-
-A centralized platform connecting students, teachers and administrators through one digital experience.
-
-### Stack
-
-`React`
-
-`Node.js`
-
-`Database`
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🧠 AI ENGINEERING
-
-`IN PROGRESS`
+### 🧠 AI Engineering
+<sub>IN PROGRESS</sub>
 
 Building the bridge between software engineering and artificial intelligence.
 
-### Focus
-
-`Python`
-
-`Data`
-
-`ML`
-
-`AI`
-
-`Automation`
+`Python` `Data` `ML` `Automation`
 
 </td>
-
 </tr>
 </table>
 
----
+<br/>
 
-<div align="center">
+## Roadmap
 
-# `06 / GITHUB`
+```mermaid
+flowchart LR
+    A([Software Engineer]) --> B([Full-Stack Dev])
+    B --> C([Python + Data])
+    C --> D([Machine Learning])
+    D --> E([AI Engineering])
+    E --> F([Intelligent Products])
 
-### CODE IS THE PROOF
-
-<br>
-
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=IbnuShemsudin&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight&bg_color=020617&title_color=C4B5FD&icon_color=8B5CF6&text_color=CBD5E1"/>
-
-&nbsp;&nbsp;
-
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IbnuShemsudin&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=020617&title_color=C4B5FD&text_color=CBD5E1"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=IbnuShemsudin&theme=tokyonight&hide_border=true&background=020617&ring=C4B5FD&fire=8B5CF6&currStreakLabel=C4B5FD&sideLabels=CBD5E1&dates=64748B" width="65%"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=IbnuShemsudin&bg_color=020617&color=CBD5E1&line=8B5CF6&point=C4B5FD&area=true&hide_border=true&custom_title=IBNU%20SHEMSUDIN%20%2F%2F%20CONTRIBUTION%20MATRIX" width="95%"/>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/IbnuShemsudin/IbnuShemsudin/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution Snake"/>
-
-</div>
-
----
-
-<div align="center">
-
-# `07 / EVOLUTION`
-
-### FROM BUILDING SOFTWARE → BUILDING INTELLIGENCE
-
-<br>
-
-```text
-              ┌───────────────────────┐
-              │   SOFTWARE ENGINEER   │
-              └───────────┬───────────┘
-                          │
-                          ▼
-              ┌───────────────────────┐
-              │    FULL-STACK DEV     │
-              └───────────┬───────────┘
-                          │
-                          ▼
-              ┌───────────────────────┐
-              │     PYTHON + DATA     │
-              └───────────┬───────────┘
-                          │
-                          ▼
-              ┌───────────────────────┐
-              │   MACHINE LEARNING    │
-              └───────────┬───────────┘
-                          │
-                          ▼
-              ┌───────────────────────┐
-              │   AI ENGINEERING      │
-              └───────────┬───────────┘
-                          │
-                          ▼
-              ┌───────────────────────┐
-              │ INTELLIGENT PRODUCTS  │
-              └───────────────────────┘
+    style A fill:#4F46E5,stroke:#4F46E5,color:#fff
+    style B fill:#5B4BE8,stroke:#5B4BE8,color:#fff
+    style C fill:#6D4AEB,stroke:#6D4AEB,color:#fff
+    style D fill:#7C3AED,stroke:#7C3AED,color:#fff
+    style E fill:#A62BE0,stroke:#A62BE0,color:#fff
+    style F fill:#C026D3,stroke:#C026D3,color:#fff
 ```
 
-<br>
+<div align="center">
 
-### THE GOAL
-
-**Become an engineer who can build intelligent products end-to-end.**
+**Goal:** become an engineer who can build intelligent products end to end.
 
 </div>
 
----
+<br/>
 
-# `08 / WHAT MATTERS`
-
-<table>
-<tr>
-
-<td align="center" width="33%">
-
-## 🌍
-
-### AFRICAN TECHNOLOGY
-
-Technology that solves real problems in African markets.
-
-</td>
-
-<td align="center" width="33%">
-
-## 🎓
-
-### EDUCATION
-
-Better digital experiences for learning and knowledge.
-
-</td>
-
-<td align="center" width="33%">
-
-## 🤖
-
-### ARTIFICIAL INTELLIGENCE
-
-Using intelligent systems to create better products.
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-## 🏪
-
-### DIGITAL COMMERCE
-
-Modern commerce experiences for emerging markets.
-
-</td>
-
-<td align="center">
-
-## ⚙️
-
-### AUTOMATION
-
-Turning repetitive work into efficient systems.
-
-</td>
-
-<td align="center">
-
-## 🚀
-
-### ENTREPRENEURSHIP
-
-Ideas → Products → Businesses → Impact.
-
-</td>
-
-</tr>
-</table>
-
----
+## What Matters
 
 <div align="center">
 
-# `09 / PHILOSOPHY`
+| 🌍 African Tech | 🎓 Education | 🤖 AI |
+|:---:|:---:|:---:|
+| Solving real problems in African markets | Better digital experiences for learning | Intelligent systems that improve products |
 
-<br>
-
-## “Technology is a tool.
-
-## **Impact is the destination.**”
-
-<br>
-
-I don't believe engineering is only about asking:
-
-`CAN I BUILD IT?`
-
-It's also about asking:
-
-`SHOULD I BUILD IT?`
-
-`WHO DOES IT HELP?`
-
-`WHAT PROBLEM DOES IT SOLVE?`
-
-`HOW CAN IT BECOME BETTER?`
-
-<br>
-
-### BUILD WITH PURPOSE.
-### LEARN RELENTLESSLY.
-### SOLVE MEANINGFUL PROBLEMS.
+| 🏪 Digital Commerce | ⚙️ Automation | 🚀 Entrepreneurship |
+|:---:|:---:|:---:|
+| Modern commerce for emerging markets | Turning repetitive work into systems | Ideas → Products → Businesses → Impact |
 
 </div>
 
----
+<br/>
+
+## Stats
 
 <div align="center">
 
-# `10 / LET'S BUILD`
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=IbnuShemsudin&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=transparent&title_color=8B5CF6&icon_color=A78BFA&text_color=8B8FA3"/>
+&nbsp;
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IbnuShemsudin&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=8B5CF6&text_color=8B8FA3"/>
 
-### Have an ambitious idea?
+<br/>
 
-### Building something meaningful?
+<img src="https://streak-stats.demolab.com/?user=IbnuShemsudin&theme=transparent&hide_border=true&ring=8B5CF6&fire=A78BFA&currStreakLabel=8B5CF6&currStreakNum=8B8FA3&sideNums=8B8FA3&sideLabels=8B8FA3&dates=8B8FA3" width="80%"/>
 
-### Let's turn it into reality.
+<br/>
 
-<br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=IbnuShemsudin&bg_color=00000000&color=8B8FA3&line=8B5CF6&point=C4B5FD&area=true&hide_border=true" width="95%"/>
 
-<a href="mailto:musteshemsu@gmail.com">
-<img src="https://img.shields.io/badge/START%20A%20CONVERSATION-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<br/>
 
-<br><br>
+<img src="https://raw.githubusercontent.com/IbnuShemsudin/IbnuShemsudin/output/github-contribution-grid-snake-dark.svg" width="90%" alt="Contribution snake"/>
 
-<a href="https://linkedin.com/in/abdurezakshemsu">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-C4B5FD?style=for-the-badge&logo=linkedin&logoColor=111827"/>
-</a>
+</div>
 
-<a href="https://github.com/IbnuShemsudin">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-020617?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<br/>
 
-<br><br>
+## Philosophy
 
-<img src="https://komarev.com/ghpvc/?username=IbnuShemsudin&style=flat-square&label=EXPLORERS&color=7C3AED"/>
+<div align="center">
 
-<br><br>
+Engineering isn't only about *can I build it?*
+It's also about *should I, who does it help, and what problem does it solve?*
 
-### IBNU SHEMSUDIN
+**Build with purpose · Learn relentlessly · Solve meaningful problems**
 
-`SOFTWARE ENGINEERING` · `FULL-STACK` · `AI`
+</div>
 
-<br>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:7C3AED,35:4F46E5,70:0F172A,100:020617"/>
+## Contact
+
+<div align="center">
+
+### Have an ambitious idea? Let's turn it into reality.
+
+<a href="mailto:musteshemsu@gmail.com"><img src="https://img.shields.io/badge/Start%20a%20conversation-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://linkedin.com/in/abdurezakshemsu"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://github.com/IbnuShemsudin"><img src="https://img.shields.io/badge/Follow%20on%20GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:C026D3,50:7C3AED,100:4F46E5"/>
 
 </div>
