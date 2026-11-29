@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset=".48" stop-color="#312E81"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
-<path fill="url(#g)" d="M0 0H1200V150H0Z"/>
-<path d="M0 108 Q300 170 600 122 T1200 108 V150H0Z" fill="#020617" opacity=".45"/>
-<text x="600" y="75" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">BUILD WITH PURPOSE  •  LEARN RELENTLESSLY  •  SOLVE MEANINGFUL PROBLEMS</text>
-</svg>
